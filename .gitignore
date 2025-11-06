@@ -1,0 +1,9 @@
+# Dependências
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Ambiente
+.env
