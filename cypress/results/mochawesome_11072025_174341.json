@@ -1,0 +1,125 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-07T20:43:33.332Z",
+    "end": "2025-11-07T20:43:41.253Z",
+    "duration": 7921,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "70bff4aa-bb4d-49af-9e83-6b03fe236afa",
+      "title": "",
+      "fullFile": "cypress\\e2e\\cadastro.cy.js",
+      "file": "cypress\\e2e\\cadastro.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "cbc21c5d-65d7-4239-9506-b9a75079839a",
+          "title": "Página de cadastro AdoPet",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve preencher os campos do formulário corretamente para cadastrar um novo usuário",
+              "fullTitle": "Página de cadastro AdoPet Deve preencher os campos do formulário corretamente para cadastrar um novo usuário",
+              "timedOut": null,
+              "duration": 4570,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.cadastrar('Marjorie Anoquevem', 'marjori4@email.com', 'Senha123');\ncy.url().should('include', '/login');",
+              "err": {},
+              "uuid": "b9f5e0ae-e3ab-4b59-9704-0531adcdc7ba",
+              "parentUUID": "cbc21c5d-65d7-4239-9506-b9a75079839a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Preencher os campos do formulário incorretamente e exibir mensagens ao usuário",
+              "fullTitle": "Página de cadastro AdoPet Preencher os campos do formulário incorretamente e exibir mensagens ao usuário",
+              "timedOut": null,
+              "duration": 1575,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('[data-test=\"submit-button\"]').click();\ncy.contains('É necessário informar um endereço de email').should('be.visible');\ncy.contains('Crie uma senha').should('be.visible');\ncy.contains('Repita a senha criada acima').should('be.visible');",
+              "err": {},
+              "uuid": "46097ef3-f947-4516-aed8-39d6f84f3ff8",
+              "parentUUID": "cbc21c5d-65d7-4239-9506-b9a75079839a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "b9f5e0ae-e3ab-4b59-9704-0531adcdc7ba",
+            "46097ef3-f947-4516-aed8-39d6f84f3ff8"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 6145,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/results",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.3.2"
+    }
+  }
+}

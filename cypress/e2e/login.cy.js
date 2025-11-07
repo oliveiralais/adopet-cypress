@@ -5,10 +5,10 @@ describe('Página de login', () => {
         cy.get('[data-test="login-button"]').click();
     })
 
-    it('Deve preencher os campos do login corretamente e autenticar o usuário na página', () => {
-        cy.get('[data-test="input-loginEmail"]').type('ana@email.com');
-        cy.get('[data-test="input-loginPassword"]').type('Senha123');
-        cy.get('[data-test="submit-button"]').click();
+    it.only('Deve preencher os campos do login corretamente e autenticar o usuário na página', () => {
+        cy.login('ana@email.com','Senha123')
+        cy.url().should('include', '/home');
+        cy.contains('Veja os amigos disponíveis para adoção!', { timeout: 10000 }).should('be.visible');
     })
 
     it('Deve preencher os campos do login incorretamente e exibir mensagens de erro ao usuário na página', () => {

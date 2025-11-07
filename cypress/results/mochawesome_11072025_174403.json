@@ -1,0 +1,201 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 6,
+    "passes": 6,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-07T20:43:58.820Z",
+    "end": "2025-11-07T20:44:03.905Z",
+    "duration": 5085,
+    "testsRegistered": 6,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "17492f7a-d34e-4f3b-83f0-ce7d4cbe2b00",
+      "title": "",
+      "fullFile": "cypress\\e2e\\navegacao-paginas.cy.js",
+      "file": "cypress\\e2e\\navegacao-paginas.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+          "title": "Teste de páginas no Adopet",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Clicar no botão \"Ver pets disponíveis para adoção\"",
+              "fullTitle": "Teste de páginas no Adopet Clicar no botão \"Ver pets disponíveis para adoção\"",
+              "timedOut": null,
+              "duration": 1139,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.button').click();",
+              "err": {},
+              "uuid": "f1c0062e-74ea-48d1-86e9-7276d7d24c9a",
+              "parentUUID": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Botão de home",
+              "fullTitle": "Teste de páginas no Adopet Botão de home",
+              "timedOut": null,
+              "duration": 262,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.header__home').click();",
+              "err": {},
+              "uuid": "2e9ff86d-1b18-45cb-a895-d2b07b2b8926",
+              "parentUUID": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Botão de mensagens",
+              "fullTitle": "Teste de páginas no Adopet Botão de mensagens",
+              "timedOut": null,
+              "duration": 370,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.header__message').click();",
+              "err": {},
+              "uuid": "1a5ed32f-cacb-4e3a-b07d-855e545bac8a",
+              "parentUUID": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Visita a página de /login do Adopet",
+              "fullTitle": "Teste de páginas no Adopet Visita a página de /login do Adopet",
+              "timedOut": null,
+              "duration": 745,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://adopet-frontend-cypress.vercel.app/login');",
+              "err": {},
+              "uuid": "d26ae98d-8827-4c2b-b779-f9b30b8a223b",
+              "parentUUID": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Visita a página de /home do Adopet",
+              "fullTitle": "Teste de páginas no Adopet Visita a página de /home do Adopet",
+              "timedOut": null,
+              "duration": 472,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://adopet-frontend-cypress.vercel.app/home');",
+              "err": {},
+              "uuid": "9af8735a-4db5-4415-9cb0-921003a74dbe",
+              "parentUUID": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Visita a página de /home do AdoPet e clique no botão “Falar com o responsável”",
+              "fullTitle": "Teste de páginas no Adopet Visita a página de /home do AdoPet e clique no botão “Falar com o responsável”",
+              "timedOut": null,
+              "duration": 413,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://adopet-frontend-cypress.vercel.app/home');\ncy.get('.header__message').click();",
+              "err": {},
+              "uuid": "a0547045-1c99-4a54-9b69-ed9505818668",
+              "parentUUID": "d073fb32-da37-415e-97d5-4c3d24b76cef",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "f1c0062e-74ea-48d1-86e9-7276d7d24c9a",
+            "2e9ff86d-1b18-45cb-a895-d2b07b2b8926",
+            "1a5ed32f-cacb-4e3a-b07d-855e545bac8a",
+            "d26ae98d-8827-4c2b-b779-f9b30b8a223b",
+            "9af8735a-4db5-4415-9cb0-921003a74dbe",
+            "a0547045-1c99-4a54-9b69-ed9505818668"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 3401,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/results",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.3.2"
+    }
+  }
+}

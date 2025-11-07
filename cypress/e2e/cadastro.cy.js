@@ -6,20 +6,15 @@ describe('Página de cadastro AdoPet', () => {
     })
 
     it('Deve preencher os campos do formulário corretamente para cadastrar um novo usuário', () => {
-        cy.get('[data-test="input-name"]').type('Marjorie Estiano');
-        cy.get('[data-test="input-email"]').type('marjorie2@email.com');
-        cy.get('[data-test="input-password"]').type('Senha123');
-        cy.get('[data-test="input-confirm-password"]').type('Senha123');
-        cy.get('[data-test="submit-button"]').click();
-        cy.get(5000);
+        cy.cadastrar('Marjorie Anoquevem','marjori4@email.com', 'Senha123');
+        cy.url().should('include', '/login');
   })
 
     it('Preencher os campos do formulário incorretamente e exibir mensagens ao usuário', () => {
         cy.get('[data-test="submit-button"]').click();
         cy.contains('É necessário informar um endereço de email').should('be.visible');
         cy.contains('Crie uma senha').should('be.visible');
-        cy.contains('Repita a senha criada acima').should('be.visible');
-        cy.get(5000);  
+        cy.contains('Repita a senha criada acima').should('be.visible'); 
     })
     
 })
